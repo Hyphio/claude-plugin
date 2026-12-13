@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "hyphio": {
+      "type": "http",
+      "url": "https://hyphio.com/app/mcp"
+    }
+  }
+}
